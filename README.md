@@ -1,1 +1,1 @@
-# MindMate_Chess_Game
+# MindMate-Chess-Game-
